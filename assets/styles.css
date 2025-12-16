@@ -1,0 +1,288 @@
+/* ===============================
+   Base Typography & Layout
+================================== */
+html, body {
+    font-family: 'Segoe UI', 'Poppins', sans-serif;
+    background-color: #f7fafc;
+    color: #1a202c;
+    font-size: 12.5px;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+/* ===============================
+   Chat Message Styling
+================================== */
+.chat-message {
+    padding: 6px 10px;
+    border-radius: 10px;
+    margin: 4px 0;
+    max-width: 95%;
+    font-size: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    word-wrap: break-word;
+}
+
+.chat-message.user {
+    background-color: #d1fae5;
+    color: #065f46;
+    text-align: right;
+    align-self: flex-end;
+}
+
+.chat-message.bot {
+    background-color: #e2e8f0;
+    color: #1a202c;
+    align-self: flex-start;
+}
+
+/* ===============================
+   Sidebar Styling (Desktop + Mobile)
+================================== */
+.sidebar .block-container {
+    background: #ffffff;
+    border-radius: 4px;
+    padding: 2px 4px;
+    font-size: 9.5px;
+    margin-top: 4px;
+    width: 100%;
+    max-width: 125px !important;
+    overflow-wrap: break-word;
+}
+
+.sidebar h2, .sidebar h3 {
+    font-size: 9px;
+    font-weight: 600;
+    margin: 2px 0 4px;
+    color: #047857;
+}
+
+.sidebar .stSelectbox > div,
+.sidebar .stRadio > div {
+    background-color: #f0fdf4;
+    border-radius: 4px;
+    padding: 2px;
+    font-size: 9px;
+}
+
+.sidebar label,
+.sidebar .stRadio > div > label {
+    font-size: 8.5px;
+    padding: 1px 0;
+    margin: 0;
+}
+
+.sidebar .stButton > button {
+    padding: 2px 4px;
+    font-size: 9px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+.sidebar {
+    max-width: 125px !important;
+    width: 125px !important;
+    overflow-x: hidden;
+}
+
+div[data-testid="stSidebar"] {
+    max-width: 125px !important;
+    min-width: 125px !important;
+    padding-left: 2px !important;
+    padding-right: 2px !important;
+}
+
+/* ===============================
+   Buttons
+================================== */
+.stButton > button {
+    background-color: #34d399;
+    color: white;
+    font-size: 12.5px;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    padding: 6px 0;
+    width: 100%;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 1px 4px rgba(52, 211, 153, 0.3);
+}
+
+.stButton > button:hover {
+    background-color: #059669;
+    transform: translateY(-1px);
+}
+
+/* ===============================
+   Header
+================================== */
+.stTitle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 18px;
+    color: #047857;
+    margin-bottom: 8px;
+}
+
+.stTitle img {
+    width: 22px;
+    height: 22px;
+}
+
+/* ===============================
+   Misc
+================================== */
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #e2e8f0;
+    margin: 8px 0;
+}
+
+.text-muted,
+.example-text {
+    font-size: 11px;
+    color: #6b7280;
+}
+
+/* ===============================
+   Responsive Tweaks (Tablet & Below)
+================================== */
+@media (max-width: 768px) {
+    html, body {
+        font-size: 11px;
+    }
+
+    .chat-message {
+        font-size: 11px;
+        padding: 5px 8px;
+    }
+
+    .sidebar .block-container {
+        font-size: 8.5px;
+        padding: 2px 3px;
+        max-width: 110px !important;
+    }
+
+    .sidebar h2, .sidebar h3 {
+        font-size: 8px;
+    }
+
+    .sidebar .stButton > button {
+        font-size: 8.5px;
+    }
+
+    .sidebar .stSelectbox > div,
+    .sidebar .stRadio > div {
+        font-size: 8px;
+        padding: 1px;
+    }
+
+    .sidebar label,
+    .sidebar .stRadio > div > label {
+        font-size: 7.5px;
+    }
+
+    div[data-testid="stSidebar"],
+    .sidebar {
+        max-width: 110px !important;
+        min-width: 110px !important;
+        width: 110px !important;
+    }
+}
+
+/* ===============================
+   Responsive Tweaks (Mobile)
+================================== */
+@media (max-width: 480px) {
+    html, body {
+        font-size: 10.5px;
+    }
+
+    .chat-message {
+        font-size: 10px;
+    }
+
+    .sidebar {
+        max-width: 100px !important;
+        min-width: 100px !important;
+    }
+
+    .sidebar .block-container {
+        font-size: 8px;
+        padding: 1px 2px;
+    }
+
+    .sidebar .stButton > button {
+        font-size: 9px;
+    }
+
+    .sidebar .stSelectbox > div,
+    .sidebar .stRadio > div {
+        font-size: 7.5px;
+    }
+
+    .sidebar h2, .sidebar h3 {
+        font-size: 7.5px;
+    }
+}
+
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: linear-gradient(135deg, #f0f4ff, #d6e4ff);
+}
+
+.login-box {
+  background: white;
+  padding: 40px 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 6px;
+  color: #0d6efd;
+  font-size: 26px;
+}
+
+.subtitle {
+  margin-bottom: 30px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-form label {
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.login-form input {
+  margin-top: 5px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #0d6efd;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}

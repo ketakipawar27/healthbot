@@ -1,0 +1,7 @@
+pip install streamlit
+
+streamlit --version
+
+streamlit run app.py or python -m streamlit run app.py
+
+pip install langchain_community
